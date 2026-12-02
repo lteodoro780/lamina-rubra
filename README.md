@@ -24,7 +24,7 @@ falas reconstruídos a partir do jogo original. O **remaster** usa a mesma lógi
 | **Som** | três músicas MIDI | música, efeitos e vozes novos, com volume de música e de sons |
 | **Ajuda** | o texto do celular | página nova com os movimentos novos e dicas na primeira vez que cada um faz falta |
 | **Opções** | som e idioma | Opções também dentro da pausa (som, vídeo, jogo, controles), modo difícil, 6 idiomas |
-| **Abertura** | — | vídeo de prólogo |
+| **Abertura e final** | o final volta direto ao menu | vídeo de prólogo; no fim, vídeo de epílogo e créditos |
 | **Conquistas** | — | 26 conquistas (bronze, prata e ouro), com aviso ao desbloquear e uma tela própria no menu e na pausa |
 
 No modo clássico nada disso muda: é o jogo original, só que no PC ou no Android.
@@ -50,11 +50,11 @@ Na página de [releases](../../releases/latest):
 
 | arquivo | para | precisa |
 |---|---|---|
-| `lamina-rubra-1.0.15-windows-x64-setup.exe` | **Windows** (instalador) | nada (Java embutido) |
-| `lamina-rubra-1.0.15-x86_64.AppImage` | **Linux** (um arquivo só) | nada (Java embutido) |
-| `lamina-rubra-1.0.15.apk` | **Android** 7.0 ou mais novo | — |
-| `lamina-rubra-1.0.15.zip` | PC (Linux e Windows) | Java 21 ([adoptium.net](https://adoptium.net/)) |
-| `lamina-rubra-1.0.15-linux-x64.tar.gz` | Linux | nada (Java embutido) |
+| `lamina-rubra-1.0.16-windows-x64-setup.exe` | **Windows** (instalador) | nada (Java embutido) |
+| `lamina-rubra-1.0.16-x86_64.AppImage` | **Linux** (um arquivo só) | nada (Java embutido) |
+| `lamina-rubra-1.0.16.apk` | **Android** 7.0 ou mais novo | — |
+| `lamina-rubra-1.0.16.zip` | PC (Linux e Windows) | Java 21 ([adoptium.net](https://adoptium.net/)) |
+| `lamina-rubra-1.0.16-linux-x64.tar.gz` | Linux | nada (Java embutido) |
 
 O remaster completo (interface, fundos, som e o vídeo do prólogo) já vem nos pacotes; o jogo abre nele.
 
