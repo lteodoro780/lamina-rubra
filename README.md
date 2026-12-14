@@ -1,125 +1,135 @@
 # Lamina Rubra
 
-Motor novo, escrito do zero, para rodar o jogo J2ME *God of War: Betrayal* (Glu Mobile, 2007) no PC e no Android, com os arquivos
-originais do jogo que **você já tem**: um modo **clássico**, fiel ao celular, e um **remaster** em tela larga.
+**English** · [Português](README.pt-BR.md)
 
-![O mesmo trecho do primeiro nível: à esquerda, o modo clássico (240×320, como no celular); à direita, o remaster em 1080p](imagens/comparacao.png)
+A new engine, written from scratch, that runs the 2007 J2ME game *God of War: Betrayal* natively on **Windows, Linux and Android**,
+using the original game files **you already own**. It has two modes: a **classic** mode, faithful to the phone version, and a full
+widescreen **remaster**.
 
-> **O Lamina Rubra não traz o jogo.** Nenhum gráfico, som, texto ou mapa do jogo vem junto. Para jogar, você precisa do arquivo
-> `.jar` original do jogo (MIDlet versão 1.4.20, do Sony Ericsson K800i, ou 1.4.8). O motor lê esse arquivo na hora de jogar e não o envia para lugar nenhum.
+![The same stretch of the first level: classic mode on the left (240×320, as on the phone), the 1080p remaster on the right](imagens/comparacao.png)
 
-## O que muda em relação ao jogo original
+> **Lamina Rubra does not include the game.** No graphics, sounds, text or maps from the game are shipped. To play, you need the
+> original game `.jar` (MIDlet version 1.4.20, from the Sony Ericsson K800i, or 1.4.8). The engine reads that file at play time and
+> never sends it anywhere.
 
-O **modo clássico** é o jogo do celular como ele era: 240×320, a física, a inteligência dos inimigos, os chefes, os menus e as
-falas reconstruídos a partir do jogo original. O **remaster** usa a mesma lógica e muda a apresentação e o controle:
+## What's different from the original
 
-| | no celular (2007) | no Lamina Rubra (remaster) |
+**Classic mode** is the phone game as it was: 240×320, with the physics, enemy AI, bosses, menus and dialogue rebuilt from the
+original game. The **remaster** runs the same game logic and changes the presentation and the controls:
+
+| | on the phone (2007) | in Lamina Rubra (remaster) |
 |---|---|---|
-| **Tela** | 240×320, retrato | 1080p em tela larga (16:9, 21:9, 16:10 ou 4:3), mostrando mais do nível nos lados, sem esticar |
-| **Fluidez** | 25 quadros por segundo | 60, 90, 120, 144, 165, 240 ou sem limite, com o movimento interpolado; VSync |
-| **Cenário** | céu liso e prédios do celular | fundos pintados com parallax (a cidade de Esparta, cidade em chamas e ruínas) |
-| **Interface** | barras do celular | HUD novo de bronze e mármore, menus e telas novos, caixa de fala com retrato de quem fala, câmera de cutscene nas falas |
-| **Controle** | teclado numérico | teclado e controle (gamepad), com botões próprios para pular, atacar, interagir, bloquear e esquivar; as teclas e os botões podem ser trocados no jogo, e os ícones mostram a tecla ou o botão de verdade |
-| **Movimentos** | os do original | e mais: esquiva, corrida com fôlego, contra-ataque (bloquear no instante do golpe), golpe descendente e pulo de altura variável |
-| **Som** | três músicas MIDI | música, efeitos e vozes novos, com volume de música e de sons |
-| **Ajuda** | o texto do celular | página nova com os movimentos novos e dicas na primeira vez que cada um faz falta |
-| **Opções** | som e idioma | Opções também dentro da pausa (som, vídeo, jogo, controles), modo difícil, 6 idiomas |
-| **Abertura e final** | o final volta direto ao menu | vídeo de prólogo; no fim, vídeo de epílogo e créditos |
-| **Conquistas** | — | 26 conquistas (bronze, prata e ouro), com aviso ao desbloquear e uma tela própria no menu e na pausa |
+| **Screen** | 240×320, portrait | 1080p widescreen (16:9, 21:9, 16:10 or 4:3), showing more of the level on the sides, no stretching |
+| **Frame rate** | 25 fps | 60, 90, 120, 144, 165, 240 or uncapped, with interpolated motion; VSync |
+| **Backgrounds** | flat sky and the phone's buildings | painted parallax backgrounds (the city of Sparta, a burning city, ruins) |
+| **Interface** | the phone's bars | new bronze-and-marble HUD, new menus and screens, dialogue box with speaker portraits, cutscene camera during dialogue |
+| **Controls** | numeric keypad | keyboard and gamepad, with dedicated buttons for jump, attack, interact, block and dodge; fully remappable in game, and button prompts show your actual key or button |
+| **Moves** | the original set | plus: dodge, sprint with stamina, counter (block right as the hit lands), plunging attack and variable-height jump |
+| **Audio** | three MIDI tracks | new music, sound effects and voices, with separate music and sound volume |
+| **Help** | the phone's text | new page covering the new moves, plus tips the first time each one is needed |
+| **Options** | sound and language | Options also in the pause menu (sound, video, gameplay, controls), hard mode, 6 languages |
+| **Intro and ending** | the ending returns straight to the menu | prologue video; epilogue video and credits at the end |
+| **Achievements** | — | 26 achievements (bronze, silver and gold), with an unlock notice and their own screen in the main menu and the pause menu |
 
-No modo clássico nada disso muda: é o jogo original, só que no PC ou no Android.
+None of this changes in classic mode: it is the original game, just running on PC or Android.
 
-## Imagens
+## Screenshots
 
 | | |
 |---|---|
-| ![O nível 1 com a cidade pintada ao fundo](imagens/remaster-nivel1.png) | ![O nível 5 com o fundo de cidade em chamas atrás das colunas](imagens/remaster-nivel5.png) |
-| Nível 1: a cidade pintada ao fundo | Nível 5: cidade em chamas atrás das colunas |
-| ![Uma fala com a câmera de cutscene e a caixa de bronze](imagens/remaster-dialogo.png) | ![O menu principal do remaster](imagens/remaster-menu.png) |
-| Falas com câmera de cutscene | Menu principal |
-| ![As Opções dentro da pausa](imagens/remaster-opcoes.png) | ![A página Novos movimentos da Ajuda](imagens/remaster-ajuda.png) |
-| Opções dentro da pausa | Ajuda: novos movimentos, com o botão de cada um |
+| ![Level 1 with the painted city in the background](imagens/remaster-nivel1.png) | ![Level 5 with the burning city behind the columns](imagens/remaster-nivel5.png) |
+| Level 1: the painted city in the background | Level 5: the burning city behind the columns |
+| ![A dialogue with the cutscene camera and the bronze dialogue box](imagens/remaster-dialogo.png) | ![The remaster's main menu](imagens/remaster-menu.png) |
+| Dialogue with the cutscene camera | Main menu |
+| ![Options inside the pause menu](imagens/remaster-opcoes.png) | ![The New Moves page in Help](imagens/remaster-ajuda.png) |
+| Options inside the pause menu | Help: new moves, each with its button |
 
-![O primeiro nível em 21:9](imagens/remaster-21x9.png)
+![The first level in 21:9](imagens/remaster-21x9.png)
 
-*Em 21:9, o nível se abre ainda mais para os lados.*
+*In 21:9, the level opens up even further to the sides.*
 
-## Baixar
+## Download
 
-Na página de [releases](../../releases/latest):
+From the [releases](../../releases/latest) page:
 
-| arquivo | para | precisa |
+| file | for | requires |
 |---|---|---|
-| `lamina-rubra-1.0.18-windows-x64-setup.exe` | **Windows** (instalador) | nada (Java embutido) |
-| `lamina-rubra-1.0.18-x86_64.AppImage` | **Linux** (um arquivo só) | nada (Java embutido) |
-| `lamina-rubra-1.0.18.apk` | **Android** 7.0 ou mais novo | — |
-| `lamina-rubra-1.0.18.zip` | PC (Linux e Windows) | Java 21 ([adoptium.net](https://adoptium.net/)) |
-| `lamina-rubra-1.0.18-linux-x64.tar.gz` | Linux | nada (Java embutido) |
+| `lamina-rubra-1.0.18-windows-x64-setup.exe` | **Windows** (installer) | nothing (Java bundled) |
+| `lamina-rubra-1.0.18-x86_64.AppImage` | **Linux** (single file) | nothing (Java bundled) |
+| `lamina-rubra-1.0.18.apk` | **Android** 7.0 or newer | — |
+| `lamina-rubra-1.0.18.zip` | PC (Linux and Windows) | Java 21 ([adoptium.net](https://adoptium.net/)) |
+| `lamina-rubra-1.0.18-linux-x64.tar.gz` | Linux | nothing (Java bundled) |
 
-O remaster completo (interface, fundos, som e o vídeo do prólogo) já vem nos pacotes; o jogo abre nele.
+The full remaster (interface, backgrounds, audio and the prologue video) is included in every package, and the game starts in it.
 
 ## PC
 
-- **Windows**: rode o instalador `.exe` (não pede administrador; cria atalhos no Menu Iniciar e na área de trabalho).
-- **Linux**: marque o `.AppImage` como executável (`chmod +x` ou nas propriedades do arquivo) e abra com dois cliques.
+- **Windows**: run the `.exe` installer (no administrator rights needed; it creates Start Menu and desktop shortcuts).
+- **Linux**: mark the `.AppImage` as executable (`chmod +x`, or in the file's properties) and double-click it.
 
-Na primeira abertura, uma janela pede o `.jar` do jogo; ele é conferido (avisa se for de outra versão) e lembrado para as próximas
-vezes. O jogo abre no remaster, em tela cheia 1080p (F11 alterna com janela).
+On first launch, a window asks for the game's `.jar`. The file is checked (you get a warning if it is a different version) and
+remembered for next time. The game opens in the remaster, fullscreen at 1080p (F11 toggles windowed mode).
 
-Nos pacotes `.zip` e `.tar.gz`, o jogo abre por `bin/lamina-rubra` (Linux) ou `bin\lamina-rubra.bat` (Windows); o caminho do `.jar`
-também pode vir na linha de comando (`bin/lamina-rubra /caminho/do/gow.jar`) ou como `jar=/caminho/do/gow.jar` em
-`~/.config/gow-motor/gow-motor.properties` (no Windows, `C:\Users\<você>\.config\gow-motor\gow-motor.properties`). O arquivo
-`gow-motor.properties.exemplo` do pacote mostra as outras opções.
+In the `.zip` and `.tar.gz` packages, start the game with `bin/lamina-rubra` (Linux) or `bin\lamina-rubra.bat` (Windows). The `.jar`
+path can also be given on the command line (`bin/lamina-rubra /path/to/gow.jar`) or as `jar=/path/to/gow.jar` in
+`~/.config/gow-motor/gow-motor.properties` (on Windows, `C:\Users\<you>\.config\gow-motor\gow-motor.properties`). The
+`gow-motor.properties.exemplo` file in the package shows the other options.
 
-O save, a configuração e os arquivos do remaster ficam em `~/.config/gow-motor/`.
+Saves, settings and the remaster files are kept in `~/.config/gow-motor/`.
 
-### Controles no teclado (remaster)
+### Keyboard controls (remaster)
 
-| ação | tecla |
+| action | key |
 |---|---|
-| andar, subir, descer | setas (ou WASD) |
-| pular | Espaço |
-| atacar (golpe, agarrar, magia) | J, X ou Enter |
-| interagir (baú, alavanca, inimigo atordoado) | E |
-| bloquear (segurado) | Shift |
-| esquiva / corrida (segurando para a frente) | Ctrl |
-| trocar de arma | Q |
-| evolução | U |
-| pausa / voltar | Esc |
-| tela cheia | F11 ou Alt+Enter |
+| walk, climb up, climb down | arrow keys (or WASD) |
+| jump | Space |
+| attack (strike, grab, magic) | J, X or Enter |
+| interact (chest, lever, stunned enemy) | E |
+| block (hold) | Shift |
+| dodge / sprint (hold while moving forward) | Ctrl |
+| switch weapon | Q |
+| upgrades | U |
+| pause / back | Esc |
+| fullscreen | F11 or Alt+Enter |
 
-Controle (gamepad) também funciona: A pula, X ataca, B interage, LT bloqueia, RT esquiva, RB troca a arma, Start pausa.
+Gamepads work too: A jumps, X attacks, B interacts, LT blocks, RT dodges, RB switches weapon, Start pauses.
 
-As teclas e os botões podem ser trocados em **Opções → Controles → Teclado** (ou **Comando**), também pela pausa: escolha a ação,
-aperte a tecla nova e pronto (Esc e F11 ficam fixos). "Repor predefinições" volta ao padrão.
+Keys and buttons can be remapped in **Options → Controls → Keyboard** (or **Gamepad**), also from the pause menu: pick the action,
+press the new key, done (Esc and F11 are fixed). "Restore defaults" brings back the default layout.
 
 ## Android
 
-1. Instale o `.apk` (permita instalar de fontes desconhecidas, se o aparelho pedir). Se tiver a 1.0.0, desinstale-a antes; as versões a partir da 1.0.1
-   atualizam direto.
-2. Na primeira abertura, toque em **Escolher o arquivo .jar** e escolha o `.jar` do jogo. Ele é conferido (outra versão é avisada) e
-   copiado para a pasta privada do app; das próximas vezes o jogo abre direto. Se o jogo não abrir com o arquivo escolhido, o app
-   volta à tela de escolha mostrando o erro. Para trocar de `.jar`, limpe os dados do app nas configurações do Android.
-3. Na primeira abertura o app também prepara os arquivos do remaster (alguns segundos). O vídeo do prólogo toca no reprodutor do
-   Android; um toque o pula.
-4. Controles de toque em pixel art, só durante a partida: o direcional à esquerda e, à direita, os botões com o ícone de cada ação
-   (pular, atacar, agir, arma, bloquear, esquiva; evolução e pausa no alto). O botão da ação pedida pisca (agir perto de um baú, pular
-   embaixo de uma corda); nas falas, um toque em qualquer lugar avança. Nos menus, toque no item para escolher e toque de novo para
-   confirmar; na evolução, deslize para mudar de arma e segure para evoluir. Em **Opções → Controles** dá para mudar o tamanho e a
-   opacidade dos botões, ligar o modo canhoto, deixar o direcional flutuante e desligar a vibração. O botão voltar do Android pausa e
-   volta nos menus.
+1. Install the `.apk` (allow installs from unknown sources if your device asks). If you have 1.0.0, uninstall it first; versions from
+   1.0.1 onward update in place.
+2. On first launch, tap **Choose the .jar file** and pick the game's `.jar`. It is checked (other versions trigger a warning) and copied
+   to the app's private folder; after that the game opens directly. If the game fails to start with the chosen file, the app returns to
+   the file picker and shows the error. To switch to a different `.jar`, clear the app's data in Android settings.
+3. On first launch the app also unpacks the remaster files (a few seconds). The prologue video plays in Android's video player; tap to
+   skip it.
+4. Pixel-art touch controls appear only during gameplay: the D-pad on the left and, on the right, a button with an icon for each action
+   (jump, attack, interact, weapon, block, dodge; upgrades and pause at the top). The button for the action you need flashes (interact
+   near a chest, jump under a rope); during dialogue, tap anywhere to continue. In menus, tap an item to select it and tap again to
+   confirm; on the upgrade screen, swipe to change weapon and hold to upgrade. **Options → Controls** lets you change button size and
+   opacity, enable left-handed mode, use a floating D-pad and turn vibration off. Android's back button pauses the game and goes back in
+   menus.
 
-Limitação desta versão: no Android, a música MIDI do modo clássico não toca (o Android não tem sintetizador MIDI). Relatos de
-problema são bem-vindos nas [issues](../../issues).
+Known limitation: on Android, classic mode's MIDI music does not play (Android has no MIDI synthesizer). Bug reports are welcome in the
+[issues](../../issues).
 
-## Créditos
+## As seen on
 
-Os fundos de cidade em chamas e de ruínas que vêm nos kits do remaster são arte do **Fenaky Lab**.
+- [Marlon Chaves #MCR](https://www.youtube.com/watch?v=stISYBy8dKw) — Brazilian YouTube channel (1.2M subscribers)
 
-## Aviso legal
+## Credits
 
-Lamina Rubra é um projeto de fãs, sem fins lucrativos e sem nenhuma ligação com a Sony Interactive Entertainment, o Santa Monica Studio
-ou a Glu Mobile. *God of War* é marca dos seus donos; o nome aparece aqui só para dizer com qual jogo o motor é compatível. O motor foi
-escrito do zero e não contém código, gráficos, sons, textos nem mapas do jogo. As imagens desta página mostram o motor rodando com
-uma cópia do jogo; os personagens e o cenário do jogo pertencem aos seus donos. Use somente uma cópia do jogo que você tenha obtido
-legalmente.
+- The burning-city and ruins backgrounds included in the remaster kits are art by **Fenaky Lab**.
+- The remaster's music, sound effects and voices are new audio made for this project with AI tools. They contain no audio from the
+  original game or from any other *God of War* game.
+
+## Legal notice
+
+Lamina Rubra is a non-commercial fan project with no affiliation with Sony Interactive Entertainment, Santa Monica Studio, Sony
+Pictures Digital, Javaground or Glu Mobile. *God of War* is a trademark of its respective owners; the name is used here only to say
+which game the engine is compatible with. The engine was written from scratch and contains no code, graphics, sounds, text or maps from
+the game. The images on this page show the engine running with a copy of the game; the game's characters and setting belong to their
+owners. Only use a copy of the game that you obtained legally.
